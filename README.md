@@ -9,3 +9,4 @@
 | ЛР6 (ЛР5 по заданию) — Простой бот для Telegram | [lr5](lr5/) | [DOCX](lr5/ЛР5%20Полосухин.docx), [PDF](lr5/ЛР5%20Полосухин.pdf) | [GitHub](https://github.com/ugapanyuk/BKIT_2021/wiki/lab_bot1) |
 | РК1 — Классы данных и запросы в Python | [rk1](rk1/) | [DOCX](rk1/РК1%20Полосухин.docx), [PDF](rk1/РК1%20Полосухин.pdf) | [GitHub](https://github.com/ugapanyuk/courses_current/blob/main/python/rk/pcpl/pcpl_rk_1.pdf) |
 | РК2 — Модульное тестирование в Python | [rk2](rk2/) | [DOCX](rk2/РК2%20Полосухин.docx), [PDF](rk2/РК2%20Полосухин.pdf) | [GitHub](https://github.com/ugapanyuk/courses_current/blob/main/python/rk/pcpl/pcpl_rk_2.pdf) |
+| ДЗ — Параллельный анализатор текстовых файлов на Go | [homework](homework/) | [DOCX](homework/ДЗ%20Полосухин.docx), [PDF](homework/ДЗ%20Полосухин.pdf) | [GitHub](https://github.com/ugapanyuk/courses_content/wiki/DZ) |
